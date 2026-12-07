@@ -1,8 +1,8 @@
 # Tiny Checkers Engine
 
 [![make.fun bounty](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/hanifwidi/tiny-shecker-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/hanifwidi/tiny-shecker-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/hanifwidi/tiny-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/hanifwidi/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 
 A checkers engine (8x8 English draughts, OpenSpiel dialect) in a single
 `main.py` of under 4,096 bytes, Python 3.13 standard library only, written
